@@ -1,0 +1,11 @@
+tensorflow>=2.10
+keras
+numpy
+opencv-python
+matplotlib
+pandas
+scikit-learn
+scipy
+jupyter
+Pillow
+tqdm

@@ -1,0 +1,4 @@
+Lung and Colon Histopathological Images Dataset (used for training)
+https://www.kaggle.com/datasets/andrewmvd/lung-and-colon-cancer-histopathological-images
+
+Note: Dataset is not included here due to size and licensing. Download from the above link and place images in `data/` following the folder structure described in README.md.

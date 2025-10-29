@@ -1,0 +1,7 @@
+This project includes a pre-trained deep learning model saved in the .h5 format.
+The file contains the trained weights of the Convolutional Neural Network (CNN) used for lung and colon tumor classification.
+
+
+
+https://drive.google.com/file/d/1n78CQH9NyEpuVDABxgfajTAMukTFmF_2/view?usp=sharing
+
